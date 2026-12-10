@@ -3,8 +3,8 @@ on:
   release:
     types: [published]
 
-env:
-  GH_TOKEN: ${{ github.token }}
+permissions:
+  contents: read
 
 jobs:
   build_and_publish:
